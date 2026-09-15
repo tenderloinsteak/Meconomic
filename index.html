@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B1220" />
+  <meta name="description" content="MECONOMIC — 스와이프로 쓰는 나의 경제 시대. 네 개의 저울 위에서 기업을 키우세요." />
+  <title>MECONOMIC — 스와이프 경영 시뮬레이션</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" integrity="sha384-ei/b2Mz3F5J8nqTvpKS89CkzDCuD7Cc+/F+OsaPUKItzHgLNKnGq3rjtYq/B7RnO" crossorigin="anonymous" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="sky"></canvas>
+  <div id="app">
+    <header>
+      <button class="icon-btn" id="btnHome" aria-label="홈으로">
+        <svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg>
+      </button>
+      <div class="brand">MECONOMIC</div>
+      <div class="hright">
+        <span class="tier-chip" id="tierChip" data-tier="0"></span>
+        <div class="clock" id="clock"></div>
+        <button class="icon-btn" id="btnHub" aria-label="업그레이드 본부">
+          <svg viewBox="0 0 24 24"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+        </button>
+        <button class="icon-btn" id="btnSound" aria-label="사운드 켜기/끄기">
+          <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg>
+        </button>
+        <button class="icon-btn" id="btnStats" aria-label="경영실록">
+          <svg viewBox="0 0 24 24"><path d="M5 20v-8"/><path d="M12 20V5"/><path d="M19 20v-11"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="meter-bar" id="meterBar"></div>
+
+    <main class="stage">
+      <div class="drag-preview" id="dragPreview"></div>
+      <div class="stack" id="stack"></div>
+      <div class="chips" id="chips"></div>
+    </main>
+
+    <footer>
+      <div class="choice-btns">
+        <button class="choice-btn left" id="btnLeft">
+          <span class="arrow">◀</span><span class="lbl" id="lblLeft"></span>
+        </button>
+        <button class="choice-btn right" id="btnRight">
+          <span class="lbl" id="lblRight"></span><span class="arrow">▶</span>
+        </button>
+      </div>
+      <div class="hint">스와이프 · 버튼 · ← → 키로 결정</div>
+    </footer>
+
+    <div class="banner" id="banner" data-tier="0"></div>
+    <div class="coach" id="coach"></div>
+
+    <div class="overlay" id="overlay"><div class="panel" id="panel"></div></div>
+    <div class="toast" id="toast"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/portraits.js"></script>
+  <script src="js/sky.js"></script>
+  <script src="js/engine.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1')) {
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
