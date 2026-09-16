@@ -1,6 +1,8 @@
 'use strict';
 /* MECONOMIC — 게임 엔진 v3
- * 엔딩 도감 · 업적 · 사운드 · 햅틱 · 경영 일지 · 튜토리얼 · 덱 로테이션 */
+ * 엔딩 도감 · 업적 · 사운드 · 햅틱 · 경영 일지 · 튜토리얼 · 덱 로테이션
+ * 구역: 명성·업그레이드 | 사운드 | 기록 | 상태 | 드로우 | 판정 | 결정처리
+ *       렌더 | 오버레이 | 업그레이드 본부 | 튜토리얼 | 저장 | 초기화 */
 (function () {
   const root = typeof window !== 'undefined' ? window : globalThis;
 
