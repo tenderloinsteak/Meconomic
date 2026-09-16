@@ -1,6 +1,6 @@
 # 작업 큐 (위에서부터 우선)
 
-- [ ] t1-cards-1: 티어1 카드 +8 (s017~, 도메인 분산) — t1 커버리지 18로 최저
+- [x] t1-cards-1: 티어1 카드 +8 (s017~s024, macro2/industry2/company1/person2/crisis1) — t1 커버리지 18→26
 - [ ] t2-cards-1: 티어2 카드 +6 (e017~, 도메인 분산)
 - [ ] chain-coverage-1: 체인 29종 중 시뮬 미관측 1장 id 확정 + 원인 기록 (장시간 시뮬로 추적)
 - [ ] tool-chain-graph: tools/chain-graph.js — follow 카드 진입점 존재·체인 종결·도달성 정적 검사

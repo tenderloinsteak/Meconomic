@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'meconomic-v18';
+const CACHE = 'meconomic-v19';
 const ASSETS = [
   './',
   './index.html',
