@@ -131,3 +131,13 @@ console.log('\n=== 크기 분포 (미세/소/중/대/특) ===');
 console.log('  ', hist.join(' / '), ' 합계', hist.reduce((a, b) => a + b, 0));
 
 console.log('\n총 이슈:', issues, '건');
+
+/* 루프 게이트: loop/baseline.json의 auditIssues보다 이슈가 많으면 실패 */
+let baseline = Infinity;
+try {
+  baseline = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'loop', 'baseline.json'), 'utf8')).auditIssues;
+} catch (e) { /* 베이스라인 없으면 관찰 전용 */ }
+if (issues > baseline) {
+  console.error('이슈 ' + issues + '건 > 베이스라인 ' + baseline + '건 — 새 이슈를 줄이거나 카드를 수정하세요');
+  process.exit(1);
+}
