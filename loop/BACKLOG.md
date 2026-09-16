@@ -8,4 +8,8 @@
 - [x] ending-1: 노사 대타협 체인(chain_lab_1~3, tiers[3,4]) + 엔딩 2종(end_labor_pact/end_esop) — 엔딩 22→24
 - [x] engine-map-1: engine.js 헤더에 13구역 색인 추가 (기존 섹션 주석 활용, 동작 변경 없음)
 - [x] feat-codex: 기구현 확인 — meco_seen 추적 + 사건 도감 패널(engine.js ~1486) 존재. 추가 작업 불필요
-- [ ] smoke-miss-report: smoke-test.js가 미관측 체인 id를 출력하도록 개선 (28/29일 때 어느 카드인지 바로 알 수 있게)
+- [x] smoke-miss-report: 미관측 체인 id 출력 추가 — 이번 런 32/32 전수 관측
+- [ ] tool-dup-text: tools/dup-text.js — 카드 title/text/label 유사 n-gram 중복 탐지 (유사 카드 쌍 보고)
+- [ ] common-cards-1: 공통 카드 +8 (m025+/i024+/co026+/p021+ 계열 — 해금 규칙 자동 적용됨을 확인)
+- [ ] chain-new-1: 새 서사 체인 1계열 + 엔딩 — 후보: 상장폐지 방어(t4·listed 필요) 또는 경영 위기 회생
+- [ ] tool-death-causes: tools/death-causes.js — 시뮬 사망 원인을 미터×방향으로 집계해 밸런스 리포트화

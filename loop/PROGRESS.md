@@ -9,3 +9,4 @@
 006 | ending-1 | 노사 대타협 체인 3장 + 엔딩 2종(백년 협약/사원들의 회사). 엔딩 22→24, 체인 관측 31/32 | smoke PASS · audit 0 · chain-graph PASS · sw v22
 007 | engine-map-1 | engine.js 헤더에 13구역 색인 추가 | gates PASS (주석만)
 007b | feat-codex | 사건 도감 이미 구현됨 확인(meco_seen+pbCodex) — 큐에서 제거 | -
+008 | smoke-miss-report | smoke-test 미관측 체인 id 출력 추가 — 이번 런 32/32 | smoke PASS · audit 0

@@ -273,7 +273,10 @@ if (results.random.med < 14) fail('무작위 생존 부족: ' + results.random.m
 if (results.random.med > 36) fail('무작위 생존 과다: ' + results.random.med);
 
 console.log('[4] 서사 체계 도달성');
-console.log('  체인 카드 관측:', track.chains.size, '/', cards.filter(c => c.kind === 'chain').length);
+const chainAll = cards.filter(c => c.kind === 'chain');
+console.log('  체인 카드 관측:', track.chains.size, '/', chainAll.length);
+const missedChains = chainAll.filter(c => !track.chains.has(c.id)).map(c => c.id);
+if (missedChains.length) console.log('  미관측 체인:', missedChains.join(', '));
 console.log('  체인 간선 통과 횟수:', track.chainEdges);
 console.log('  시뮬 중 발견된 분기 엔딩:', Array.from(track.endings).join(', ') || '없음');
 ok(track.chains.size >= 15);
