@@ -13,4 +13,6 @@
 - [ ] common-cards-1: 공통 카드 +8 (m025+/i024+/co026+/p021+ 계열 — 해금 규칙 자동 적용됨을 확인)
 - [ ] chain-new-1: 새 서사 체인 1계열 + 엔딩 — 후보: 상장폐지 방어(t4·listed 필요) 또는 경영 위기 회생
 - [x] tool-death-causes: tools/death-causes.js — 사망 원인 미터×방향 집계. 발견: 무작위 전략 사망의 93.5%가 현금↓
-- [ ] cash-rebalance-1: 현금 유입 카드 보강 (fx 총량 cash -1414 vs risk +551 비대칭). 매출/로열티/자산매각/회수 계열 카드 ~10장 추가 후 death-causes 재측정
+- [x] cash-rebalance-1: 현금 유입 카드 10장 추가(x009/x010 구원 + s/e/d/b 각 2장). 사망 편중 93.5→92.6% 미세 개선 — 구조적 부족, 후속 필요
+- [ ] cash-rebalance-2: 결산 카드에 분기 매출(cash+소량) 반영 등 메커니즘 레벨 현금 유입 — 대역 영향 있으므로 설계안을 PROGRESS에 남기고 사람 승인 대기
+- [ ] common-cards-2: m/i/co/p 신규 카드 시 현금 유입 선택지 비율 상향 (cash+ 제공 카드 88→110 목표)
