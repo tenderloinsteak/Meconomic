@@ -10,3 +10,4 @@
 007 | engine-map-1 | engine.js 헤더에 13구역 색인 추가 | gates PASS (주석만)
 007b | feat-codex | 사건 도감 이미 구현됨 확인(meco_seen+pbCodex) — 큐에서 제거 | -
 008 | smoke-miss-report | smoke-test 미관측 체인 id 출력 추가 — 이번 런 32/32 | smoke PASS · audit 0
+009 | tool-dup-text | dup-text.js 작성. s022↔i008 유사(0.56) 적발→s022 재작성(앱 심사 지연). WARN 11건 잔존 | 전 게이트 PASS · sw v22

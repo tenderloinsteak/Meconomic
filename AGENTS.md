@@ -26,6 +26,7 @@ Reigns식 스와이프 경영 시뮬레이션. 빌드 없는 바닐라 JS PWA.
 2. `node tools/smoke-test.js` → exit 0
 3. `node tools/audit.js` → exit 0 (이슈 수 ≤ `loop/baseline.json`의 auditIssues)
 4. `node tools/chain-graph.js` → exit 0 (WARN 허용, FAIL 금지)
+5. `node tools/dup-text.js` → exit 0 (제목 유사도 FAIL 금지, WARN 허용)
 
 ## 루프
 
