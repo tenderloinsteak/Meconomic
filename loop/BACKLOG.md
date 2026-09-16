@@ -16,3 +16,5 @@
 - [x] cash-rebalance-1: 현금 유입 카드 10장 추가(x009/x010 구원 + s/e/d/b 각 2장). 사망 편중 93.5→92.6% 미세 개선 — 구조적 부족, 후속 필요
 - [ ] cash-rebalance-2 (blocked: 사람 승인 대기) — 설계안 loop/CASH-REBALANCE-PROPOSAL.md. 티어별 결산 매출 +2~5. 대역 조정 필요
 - [ ] common-cards-2: m/i/co/p 신규 카드 시 현금 유입 선택지 비율 상향 (cash+ 제공 카드 88→110 목표)
+- [x] tool-coverage: tools/coverage.js — 도메인×티어 매트릭스 + 해금 분포 + 빈 칸 TOP8 자동 지목 (자가 시드, 축D)
+- [x] crisis-cards-1: 위기 카드 +4 (x011~x014) — cash_high/growth_low/share_low/risk_high 극단 2번째 구원 카드 (자가 시드, coverage 결과 기반)
