@@ -6,3 +6,4 @@
 003 | chain-coverage-1 | 4000회 시뮬로 체인 29/29 전수 관측 — 28/29는 표본 분산, 결함 아님 | 게이트 해당없음(분석만)
 004 | tool-chain-graph | tools/chain-graph.js 추가, 게이트 등록. 엔트리 11종·사이클0·WARN 1(chain_uni_1 좁은 윈도) | chain-graph PASS
 005 | achieve-1 | 업적 4종 추가 (22→26), 기존 트리거 재사용 | smoke PASS · audit 0 · sw v21
+006 | ending-1 | 노사 대타협 체인 3장 + 엔딩 2종(백년 협약/사원들의 회사). 엔딩 22→24, 체인 관측 31/32 | smoke PASS · audit 0 · chain-graph PASS · sw v22

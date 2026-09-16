@@ -71,6 +71,8 @@
     end_unicorn:     { t: '유니콘 등극', type: 'story', icon: 'win', d: '10억 달러. 숫자가 회사의 별명이 되었다. 벽에 걸린 데모데이 사진이 어제 일처럼 새록새록 떠오른다.' },
     end_overseas:    { t: '해협을 건너다', type: 'story', icon: 'win', d: '현지 법인이 첫 흑자를 냈다. 다른 언어로 된 만세소리가 사무실 창을 넘어 들려온다.' },
     end_tech_std:    { t: '표준의 왕좌', type: 'story', icon: 'win', d: '차세대 규격 논쟁은 끝났다. 업계 전체가 우리 문법으로 말하게 되었다.' },
+    end_labor_pact:  { t: '백년 협약', type: 'story', icon: 'win', d: '무파업 협약에 두 대표가 서명했다. 업계 교과서에 실릴 노사 문서가 탄생했다.' },
+    end_esop:        { t: '사원들의 회사', type: 'story', icon: 'win', d: '우리사주조합 발표에 구내식당이 축제장이 됐다. 이 회사는 이제 진짜 모두의 것이다.' },
     st_decade:       { t: '십년의 경영', type: 'story', icon: 'win', d: '40개 분기. 십 년. 당신의 회사는 이제 지역의 지형 그 자체다.' },
     st_legend:       { t: '산업의 전설', type: 'story', icon: 'win', d: '백 분기 동안 무너지지 않은 저울. 시장은 당신을 전설이라 부르기 시작했다.' },
     win_worldclass:  { t: '월드클래스', type: 'win', icon: 'win', d: '상장사가 된 당신의 회사가 세계 시장에서 이름을 알린다. 네 개의 저울 위에서 완벽한 균형을 잡아낸 경영자, 시장은 당신을 그렇게 부른다.' }
@@ -1555,6 +1557,23 @@
       ['업계 협약 주도', { cash: -11, share: +6, risk: -7 }],
       ['법적 대응 선택', { cash: -5, risk: +10 }],
       { endL: 'end_green', follow: true }),
+
+    /* 노사 서사 — 대타협 [3,4] */
+    c('chain_lab_1', 'company', 'chain', '노조위원장', '창사 첫 단체협약 개정안',
+      '조합이 상시 소통 체계와 성과 공유를 동시에 요구했습니다.',
+      ['대타협 추진', { cash: -8, risk: -6, growth: +4 }],
+      ['원칙대로 협상', { risk: +7, share: +3 }],
+      { tiers: [3, 4], once: true, nextL: 'chain_lab_2', nextR: 'chain_lab_2' }),
+    c('chain_lab_2', 'chain', 'chain', '인사노무팀장', '협약안 초안 검토',
+      '근로시간·성과급 기준·인사 절차 문구가 쟁점으로 남았습니다.',
+      ['과감한 수용', { cash: -10, risk: -8 }],
+      ['단계적 적용', { cash: -5, risk: +4 }],
+      { follow: true, nextL: 'chain_lab_3', nextR: 'chain_lab_3' }),
+    c('chain_lab_3', 'chain', 'chain', '노조위원장', '조인식 하루 전',
+      '조합원 총회를 앞두고 마지막 선택입니다. 어떤 제안을 올릴까요.',
+      ['무파업 선언 교환', { share: +4, risk: -5 }],
+      ['우리사주 제안', { cash: -7, growth: +4 }],
+      { endL: 'end_labor_pact', endR: 'end_esop', follow: true }),
 
     c('g011', 'industry', 'response', 'AI 윤리 컨소시엄', '생성 AI 저작권 분쟁',
       '학습 데이터 저작권 소송이 업계 곳곳에서 터지고 있습니다.',
