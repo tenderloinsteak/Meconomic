@@ -12,4 +12,5 @@
 - [x] tool-dup-text: tools/dup-text.js 작성(제목 trigram·전문 bigram) — s022↔i008 실제 유사 카드 적발 후 s022 재작성, 게이트 5번 등록
 - [ ] common-cards-1: 공통 카드 +8 (m025+/i024+/co026+/p021+ 계열 — 해금 규칙 자동 적용됨을 확인)
 - [ ] chain-new-1: 새 서사 체인 1계열 + 엔딩 — 후보: 상장폐지 방어(t4·listed 필요) 또는 경영 위기 회생
-- [ ] tool-death-causes: tools/death-causes.js — 시뮬 사망 원인을 미터×방향으로 집계해 밸런스 리포트화
+- [x] tool-death-causes: tools/death-causes.js — 사망 원인 미터×방향 집계. 발견: 무작위 전략 사망의 93.5%가 현금↓
+- [ ] cash-rebalance-1: 현금 유입 카드 보강 (fx 총량 cash -1414 vs risk +551 비대칭). 매출/로열티/자산매각/회수 계열 카드 ~10장 추가 후 death-causes 재측정
