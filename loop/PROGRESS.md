@@ -14,3 +14,4 @@
 010 | tool-death-causes | death-causes.js 추가. 무작위 사망 93.5%가 현금↓, fx 총량 cash -1414(유입630/유출2044) 비대칭 확인 — 리밸런스 작업 큐잉 | 게이트 해당없음(신규 도구)
 011 | cash-rebalance-1 | 현금 유입 카드 10장(x009~x010 구원 포함). 사망 편중 93.5→92.6% — 카드 추가만으론 부족, 메커니즘 레벨 후속 큐잉 | smoke PASS · audit 0 · sw v23
 012 | common-cards-1 | 공통 카드 8장(현금 유입 6면). dup-text가 p022↔p003 중복(0.63) 적발→교체 | smoke PASS · audit 0 · dup WARN12 · sw v24
+014 | cash-rebalance-2 | 설계안 작성(loop/CASH-REBALANCE-PROPOSAL.md): 결산 매출 +4 시 현금↓사망 79→37%, 중앙값 +20Q로 대역 이탈 → 사람 승인 필요 | 분석만, 코드 변경 없음

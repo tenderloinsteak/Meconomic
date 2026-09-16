@@ -73,6 +73,8 @@
     end_tech_std:    { t: '표준의 왕좌', type: 'story', icon: 'win', d: '차세대 규격 논쟁은 끝났다. 업계 전체가 우리 문법으로 말하게 되었다.' },
     end_labor_pact:  { t: '백년 협약', type: 'story', icon: 'win', d: '무파업 협약에 두 대표가 서명했다. 업계 교과서에 실릴 노사 문서가 탄생했다.' },
     end_esop:        { t: '사원들의 회사', type: 'story', icon: 'win', d: '우리사주조합 발표에 구내식당이 축제장이 됐다. 이 회사는 이제 진짜 모두의 것이다.' },
+    end_survivor:    { t: '벼랑 끝 생존', type: 'story', icon: 'win', d: '상장폐지 기로에서 돌아왔다. 거래소 게시판의 종목코드가 다시 정상으로 바뀐다.' },
+    end_rebuild:     { t: '재기의 결단', type: 'story', icon: 'win', d: '스스로 간판을 내렸다. 비상장사로 다시 시작한 회사는 오히려 가벼워졌다.' },
     st_decade:       { t: '십년의 경영', type: 'story', icon: 'win', d: '40개 분기. 십 년. 당신의 회사는 이제 지역의 지형 그 자체다.' },
     st_legend:       { t: '산업의 전설', type: 'story', icon: 'win', d: '백 분기 동안 무너지지 않은 저울. 시장은 당신을 전설이라 부르기 시작했다.' },
     win_worldclass:  { t: '월드클래스', type: 'win', icon: 'win', d: '상장사가 된 당신의 회사가 세계 시장에서 이름을 알린다. 네 개의 저울 위에서 완벽한 균형을 잡아낸 경영자, 시장은 당신을 그렇게 부른다.' }
@@ -1674,6 +1676,24 @@
       ['무파업 선언 교환', { share: +4, risk: -5 }],
       ['우리사주 제안', { cash: -7, growth: +4 }],
       { endL: 'end_labor_pact', endR: 'end_esop', follow: true }),
+
+    /* 상장폐지 서사 — 상장사 한정, 재무 악화 시 진입 [3,4] */
+    c('chain_del_1', 'company', 'chain', '거래소 규제부', '상장적격성 실질심사 통보',
+      '관리종목 지정 위기입니다. 개선 기간 안에 결과를 내야 합니다.',
+      ['개선 계획 제출', { cash: -8, risk: -5 }],
+      ['소명 자료 준비', { risk: +5, cash: -4 }],
+      { tiers: [3, 4], once: true, nextL: 'chain_del_2', nextR: 'chain_del_2',
+        cond: s => s.flags.listed && (s.meters.cash <= 35 || s.meters.risk >= 55) }),
+    c('chain_del_2', 'chain', 'chain', 'CFO', '개선 기간 종반',
+      '심사위원들이 마지막 증빙을 요구합니다. 수위를 정해야 합니다.',
+      ['자산 매각 포함 쇄신', { cash: +12, share: -7, growth: -4 }],
+      ['주주 설득 집중', { risk: -5, share: +5 }],
+      { follow: true, nextL: 'chain_del_3', nextR: 'chain_del_3' }),
+    c('chain_del_3', 'chain', 'chain', '거래소 심사위원', '최종 심의 당일',
+      '이사회실 밖에서 결과를 기다립니다. 두 길이 남았습니다.',
+      ['상장 유지 호소', { risk: -5 }],
+      ['자진 상폐 후 재기', { cash: -6, growth: -5 }],
+      { endL: 'end_survivor', endR: 'end_rebuild', follow: true }),
 
     c('g011', 'industry', 'response', 'AI 윤리 컨소시엄', '생성 AI 저작권 분쟁',
       '학습 데이터 저작권 소송이 업계 곳곳에서 터지고 있습니다.',
