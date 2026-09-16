@@ -11,7 +11,7 @@
 - [x] smoke-miss-report: 미관측 체인 id 출력 추가 — 이번 런 32/32 전수 관측
 - [x] tool-dup-text: tools/dup-text.js 작성(제목 trigram·전문 bigram) — s022↔i008 실제 유사 카드 적발 후 s022 재작성, 게이트 5번 등록
 - [x] common-cards-1: 공통 카드 +8 (m025~m026/i024~i025/co026~co027/p021~p022). p022는 p003과 제목 중복→'회고 글 확산'으로 교체
-- [ ] chain-new-1: 새 서사 체인 1계열 + 엔딩 — 후보: 상장폐지 방어(t4·listed 필요) 또는 경영 위기 회생
+- [x] chain-new-1: 상장폐지 방어 체인 chain_del_1~3 (tiers[3,4], cond: listed + cash≤35|risk≥55) + 엔딩 end_survivor/end_rebuild — loop(014) 커밋에 미기록 포함돼 있었음, 017에서 확인·정정
 - [x] tool-death-causes: tools/death-causes.js — 사망 원인 미터×방향 집계. 발견: 무작위 전략 사망의 93.5%가 현금↓
 - [x] cash-rebalance-1: 현금 유입 카드 10장 추가(x009/x010 구원 + s/e/d/b 각 2장). 사망 편중 93.5→92.6% 미세 개선 — 구조적 부족, 후속 필요
 - [ ] cash-rebalance-2 (blocked: 사람 승인 대기) — 설계안 loop/CASH-REBALANCE-PROPOSAL.md. 티어별 결산 매출 +2~5. 대역 조정 필요

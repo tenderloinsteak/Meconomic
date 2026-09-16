@@ -17,3 +17,4 @@
 014 | cash-rebalance-2 | 설계안 작성(loop/CASH-REBALANCE-PROPOSAL.md): 결산 매출 +4 시 현금↓사망 79→37%, 중앙값 +20Q로 대역 이탈 → 사람 승인 필요 | 분석만, 코드 변경 없음
 015 | tool-coverage | coverage.js 추가 — crisis 도메인 최빈칸(12~18장) 확인, 해금 분포 리포트 | 게이트 해당없음(신규 도구)
 016 | crisis-cards-1 | 위기 카드 4장 추가(x011~x014), audit이 x013 주효과 미달 적발→+10 보정 | smoke PASS · audit 0 · sw v26
+017 | errata | 기록 정정 — loop(014) 커밋에 chain-new-1 구현(chain_del_1~3+end_survivor/end_rebuild)이 '코드 변경 없음'으로 미기록 포함 확인 → BACKLOG [x]·METRICS 최신화. 015+016은 loop(016) 단일 커밋에 병합, 013 번호 생략 확인. data.js '서사 CHAIN (8)→(22)' 헤더·ITERATION 게이트 수 표기 정정 | smoke PASS · audit 0 · sw v27
