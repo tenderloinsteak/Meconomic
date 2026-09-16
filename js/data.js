@@ -88,6 +88,8 @@
     { id: 'ach_daily', t: '오늘도 출근', d: '데일리 도전에 참여했다', ring: 1, pre: [] },
     { id: 'ach_story3', t: '서사의 장인', d: '서사 엔딩 3개를 발견했다', ring: 1, pre: [] },
     { id: 'ach_listed', t: '첫 상장', d: 'IPO를 완수했다', ring: 1, pre: [] },
+    { id: 'ach_firstfall', t: '첫 몰락', d: '처음으로 몰락 엔딩을 맞았다', ring: 1, pre: [] },
+    { id: 'ach_qc1', t: '소방수 입문', d: '위기 사건을 처음으로 처리했다', ring: 1, pre: [] },
     /* ring2 */
     { id: 'ach_sme', t: '중소 반열', d: '회사를 중소기업으로 키웠다', ring: 2, pre: ['ach_year'] },
     { id: 'ach_term30', t: '불멸의 임기', d: '한 임기를 30분기 이상 유지했다', ring: 2, pre: ['ach_year'] },
@@ -95,6 +97,7 @@
     { id: 'ach_stories6', t: '이야기꾼', d: '여섯 개의 서사·영광 엔딩을 발견했다', ring: 2, pre: ['ach_story3'] },
     { id: 'ach_skiller', t: '선구 경영인', d: '업그레이드 세 개를 해금했다', ring: 2, pre: [] },
     { id: 'ach_pure', t: '균형의 미학', d: '편향 압박 없이 20분기를 버텼다', ring: 2, pre: ['ach_year'] },
+    { id: 'ach_tier3', t: '중견 반열', d: '회사를 중견기업으로 키웠다', ring: 2, pre: ['ach_sme'] },
     /* ring3 */
     { id: 'ach_bigcorp', t: '대기업 반열', d: '회사를 대기업으로 키웠다', ring: 3, pre: ['ach_sme'] },
     { id: 'ach_dynasty', t: '왕조의 시대', d: '5대 CEO를 배출했다', ring: 3, pre: ['ach_term30'] },
@@ -103,6 +106,7 @@
     { id: 'ach_reorg', t: '회생의 기술', d: '회생절차를 완수했다', ring: 3, pre: ['ach_sme'] },
     { id: 'ach_stories_all', t: '모든 결말의 목격자', d: '열한 개의 서사·영광 엔딩을 모두 발견했다', ring: 3, pre: ['ach_stories6'] },
     { id: 'ach_decade', t: '십 년 묵은 회사', d: '누적 40분기를 넘겼다', ring: 3, pre: ['ach_term30'] },
+    { id: 'ach_fame200', t: '명망가', d: '누적 명성 200을 모았다', ring: 3, pre: ['ach_skiller'] },
     /* ring4 */
     { id: 'ach_worldclass', t: '월드클래스', d: '월드클래스 엔딩에 도달했다', ring: 4, pre: ['ach_bigcorp'] },
     { id: 'ach_century', t: '백 분기 클럽', d: '누적 100분기를 돌파했다', ring: 4, pre: ['ach_decade'] },
